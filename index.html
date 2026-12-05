@@ -4,7 +4,6 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <script>document.documentElement.classList.add("product-page-booting");</script>
     <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#f4f4ef" media="(prefers-color-scheme: light)">
     <title>ModScan — Kaizōsha</title>
@@ -14,9 +13,9 @@
     <meta name="publisher" content="Kaizōsha">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="application-name" content="ModScan">
-    <link rel="icon" type="image/png" sizes="1024x1024" href="/icon.png?v=20260820-compact-mark">
-    <link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg?v=20260820-live-text-mark">
-    <link rel="apple-touch-icon" href="/icon.png?v=20260820-compact-mark">
+    <link rel="icon" type="image/png" sizes="1024x1024" href="/icon.png?v=7654862f48">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg?v=f5e8ac2542">
+    <link rel="apple-touch-icon" href="/icon.png?v=7654862f48">
     <link rel="manifest" href="/site.webmanifest?v=20260820-live-text-icon">
     <link rel="canonical" href="https://modscan.kaizosha.org/">
     <meta property="og:title" content="ModScan — Kaizōsha">
@@ -59,14 +58,13 @@
         }
       }
     </script>
-    <link rel="stylesheet" href="/assets/styles/brand.css?v=20260828-language-catalog-43">
-    <link rel="stylesheet" href="/assets/styles/markdown.css?v=20260925-language-status-1">
-    <link rel="stylesheet" href="/assets/styles/site-language.css?v=20260925-code-only-1">
-    <script src="/assets/scripts/site-language.js?v=20260925-code-only-1" defer></script>
-    <link rel="stylesheet" href="/assets/styles/product-continuation.css?v=20260821-seamless-handoff-v2">
-    <script src="/assets/scripts/site-motion.js?v=20260818-dynamic-grid" defer></script>
-    <link rel="stylesheet" href="/assets/styles/product-model.css?v=656095d6eeb8">
-    <script src="/assets/scripts/product-model.js?v=3aabcb968b8a" defer></script>
+    <link rel="stylesheet" href="/assets/styles/brand.css?v=4722d669ef">
+    <link rel="stylesheet" href="/assets/styles/markdown.css?v=f3e9477d63">
+    <link rel="stylesheet" href="/assets/styles/site-language.css?v=d9aabfd9d6">
+    <script src="/assets/scripts/site-language.js?v=99f9ce0a7e" defer></script>
+    <link rel="stylesheet" href="/assets/styles/product.css?v=447e5b4ff4">
+    <script src="/assets/scripts/product.js?v=7b4557273c"></script>
+    <script src="/assets/scripts/site-motion.js?v=8f8a5d2fc3" defer></script>
   </head>
   <body data-page-family="directory" data-page="modscan">
     <a class="skip-link" href="#modscan-detail">Skip to ModScan details</a>
@@ -121,9 +119,8 @@
                 <div class="product-cell__actions">
                   <a href="https://kaizosha.org/" aria-label="Close ModScan and return to the Kaizōsha product directory">[ CLOSE ]</a>
                   <a class="product-cell__explore" href="#about" aria-label="Explore ModScan details">[ EXPLORE ↗ ]</a>
-                  <a href="#modscan-model" data-model-link>[ TRY THE MODEL ↓ ]</a>
                 </div>
-                <a class="product-cell__scroll-cue product-cue" href="#about" data-product-cue>[ SCROLL TO OPEN ModScan ↓ ]</a>
+                <a class="product-cell__scroll-cue product-cue" href="#about" ><span class="product-cue__fine">[ SCROLL TO OPEN ModScan ↓ ]</span><span class="product-cue__touch">[ SWIPE UP TO OPEN ModScan ↑ ]</span></a>
               </div>
             </div>
 
@@ -140,31 +137,6 @@
                   <li>Sort and filter the results to find large or old dependency directories.</li>
                   <li>Review the exact project and path before choosing any deletion action.</li>
                 </ol>
-              <!-- anatomy:model:start -->
-              <figure class="product-model iso" id="modscan-model" data-working-model="modscan" data-no-translate aria-labelledby="modscan-model-title">
-                <div class="model-heading"><span>FIG 05</span><h3 id="modscan-model-title">ModScan terminal</h3></div>
-                <div class="model-plate">
-                  <div class="app-scene" data-app-kind="terminal">
-                    <svg class="iso-svg app-housing" viewBox="0 0 640 400" preserveAspectRatio="none" aria-hidden="true"><title>ModScan terminal with its native header, live inventory statistics, sortable project table, status rows, and selected node_modules path.</title><g class="iso-solid"><path class="iso-fill" d="M14 367.3L14 30.8L14.1 29.1L14.5 27.5L15.2 26L16.1 24.6L17.2 23.4L18.5 22.3L20 21.5L21.6 20.9L23.2 20.5L24.9 20.4L617.8 20.4L619.5 20.5L621.2 20.9L622.8 21.5L624.2 22.3L625.5 23.4L626.7 24.6L627.6 26L628.2 27.5L628.6 29.1L628.7 30.8L628.7 371.9L628.6 373.5L628.2 375.1L627.6 376.6L626.7 378L625.5 379.2L624.2 380.3L622.8 381.2L621.2 381.8L619.5 382.2L617.8 382.3L24.9 382.3L23.2 382.2L21.6 381.8L20 381.2L18.5 380.3L17.2 379.2L16.1 378L15.2 376.6L14.5 375.1L14.1 373.5L14 371.9Z"/><path class="iso-shade" data-shade="0" d="M628.7 371.9L628.6 373.5L628.6 368.9L628.7 367.3ZM628.6 373.5L628.2 375.1L628.2 370.5L628.6 368.9ZM628.2 375.1L627.6 376.6L627.6 372L628.2 370.5ZM627.6 376.6L626.7 378L626.7 373.4L627.6 372ZM626.7 378L625.5 379.2L625.5 374.6L626.7 373.4ZM625.5 379.2L624.2 380.3L624.2 375.7L625.5 374.6ZM624.2 380.3L622.8 381.2L622.8 376.5L624.2 375.7Z"/><path class="iso-shade" data-shade="1" d="M622.8 381.2L621.2 381.8L621.2 377.1L622.8 376.5ZM621.2 381.8L619.5 382.2L619.5 377.5L621.2 377.1ZM619.5 382.2L617.8 382.3L617.8 377.6L619.5 377.5Z"/><path class="iso-shade" data-shade="2" d="M617.8 382.3L24.9 382.3L24.9 377.6L617.8 377.6ZM24.9 382.3L23.2 382.2L23.2 377.5L24.9 377.6ZM23.2 382.2L21.6 381.8L21.6 377.1L23.2 377.5ZM21.6 381.8L20 381.2L20 376.5L21.6 377.1Z"/><path class="iso-shade" data-shade="3" d="M20 381.2L18.5 380.3L18.5 375.7L20 376.5ZM18.5 380.3L17.2 379.2L17.2 374.6L18.5 375.7ZM17.2 379.2L16.1 378L16.1 373.4L17.2 374.6ZM16.1 378L15.2 376.6L15.2 372L16.1 373.4ZM15.2 376.6L14.5 375.1L14.5 370.5L15.2 372ZM14.5 375.1L14.1 373.5L14.1 368.9L14.5 370.5ZM14.1 373.5L14 371.9L14 367.3L14.1 368.9Z"/><path class="iso-top" d="M617.8 20.4L619.5 20.5L621.2 20.9L622.8 21.5L624.2 22.3L625.5 23.4L626.7 24.6L627.6 26L628.2 27.5L628.6 29.1L628.7 30.8L628.7 367.3L628.6 368.9L628.2 370.5L627.6 372L626.7 373.4L625.5 374.6L624.2 375.7L622.8 376.5L621.2 377.1L619.5 377.5L617.8 377.6L24.9 377.6L23.2 377.5L21.6 377.1L20 376.5L18.5 375.7L17.2 374.6L16.1 373.4L15.2 372L14.5 370.5L14.1 368.9L14 367.3L14 30.8L14.1 29.1L14.5 27.5L15.2 26L16.1 24.6L17.2 23.4L18.5 22.3L20 21.5L21.6 20.9L23.2 20.5L24.9 20.4Z"/><path class="iso-line iso-crease" data-tone="lo" d="M628.7 367.3L628.6 368.9L628.2 370.5L627.6 372L626.7 373.4L625.5 374.6L624.2 375.7L622.8 376.5L621.2 377.1L619.5 377.5L617.8 377.6L24.9 377.6L23.2 377.5L21.6 377.1L20 376.5L18.5 375.7L17.2 374.6L16.1 373.4L15.2 372L14.5 370.5L14.1 368.9L14 367.3"/><path class="iso-line iso-bevel" data-tone="lo" d="M628.7 367.3L627.3 368.7L626.9 370.1L626.3 371.4L625.6 372.6L624.6 373.7L623.4 374.6L622.2 375.4L620.8 375.9L619.3 376.2L617.8 376.3L25 376.3L23.4 376.2L22 375.9L20.6 375.4L19.3 374.6L18.2 373.7L17.2 372.6L16.4 371.4L15.8 370.1L15.5 368.7L14 367.3"/><path class="iso-line iso-edge" data-tone="hi" d="M14 367.3L14 30.8L14.1 29.1L14.5 27.5L15.2 26L16.1 24.6L17.2 23.4L18.5 22.3L20 21.5L21.6 20.9L23.2 20.5L24.9 20.4L617.8 20.4L619.5 20.5L621.2 20.9L622.8 21.5L624.2 22.3L625.5 23.4L626.7 24.6L627.6 26L628.2 27.5L628.6 29.1L628.7 30.8L628.7 367.3M628.7 371.9L628.6 373.5L628.2 375.1L627.6 376.6L626.7 378L625.5 379.2L624.2 380.3L622.8 381.2L621.2 381.8L619.5 382.2L617.8 382.3L24.9 382.3L23.2 382.2L21.6 381.8L20 381.2L18.5 380.3L17.2 379.2L16.1 378L15.2 376.6L14.5 375.1L14.1 373.5L14 371.9M628.7 367.3L628.7 371.9M14 367.3L14 371.9"/></g><path class="iso-line" data-tone="faint" d="M617.8 30.1L617.9 30.1L618 30.1L618.1 30.2L618.2 30.2L618.3 30.3L618.4 30.4L618.4 30.5L618.5 30.5L618.5 30.6L618.5 30.8L618.5 367.3L618.5 367.4L618.5 367.5L618.4 367.5L618.4 367.6L618.3 367.7L618.2 367.8L618.1 367.8L618 367.9L617.9 367.9L617.8 367.9L24.9 367.9L24.8 367.9L24.7 367.9L24.6 367.8L24.5 367.8L24.4 367.7L24.4 367.6L24.3 367.5L24.3 367.5L24.3 367.4L24.2 367.3L24.2 30.8L24.3 30.6L24.3 30.5L24.3 30.5L24.4 30.4L24.4 30.3L24.5 30.2L24.6 30.2L24.7 30.1L24.8 30.1L24.9 30.1Z"/></svg>
-                    <div class="app-screen" data-app-surface="modscan"><section class="modscan-app" aria-label="ModScan sample terminal" data-app-name="ModScan">
-    <header class="app-windowbar terminal-windowbar" data-app-region="window"><span class="terminal-command">$ modscan</span><span class="app-demo-label">SAMPLE</span></header>
-    <div class="terminal-workspace">
-      <div class="terminal-heading" data-app-region="header"><strong>MODSCAN</strong><p>Sort <span data-model-text="sort">size ↓</span><span aria-hidden="true"> | </span>Filter <span data-model-text="filter">all</span></p></div>
-      <dl class="terminal-stats" data-app-region="statistics"><div><dt>NODE_MODULES</dt><dd data-model-text="activeCount">4</dd></div><div><dt>Size</dt><dd data-model-text="activeSize">660 MB</dd></div><div><dt>Freed</dt><dd data-model-text="freedSize">0 MB</dd></div></dl>
-      <p class="terminal-scan-status" data-model-text="scanStatus">Showing 4 of 4 modules (all filter)</p>
-      <div class="terminal-table-wrap" data-app-region="inventory"><table class="terminal-table" aria-label="Sample node_modules inventory"><thead><tr><th scope="col">STATUS</th><th scope="col">PROJECT</th><th scope="col" class="terminal-path">PATH</th><th scope="col" class="terminal-size">SIZE</th><th scope="col" class="terminal-modified">MODIFIED</th></tr></thead><tbody><tr data-project-row="2" data-selected="true" aria-selected="true"><td class="terminal-status" data-project-status>Available</td><th scope="row">studio</th><td class="terminal-path">/sample/projects/studio/node_modules</td><td class="terminal-size">320 MB</td><td class="terminal-modified">90 days ago</td></tr><tr data-project-row="1" data-selected="false" aria-selected="false"><td class="terminal-status" data-project-status>Available</td><th scope="row">atlas</th><td class="terminal-path">/sample/projects/atlas/node_modules</td><td class="terminal-size">180 MB</td><td class="terminal-modified">45 days ago</td></tr><tr data-project-row="3" data-selected="false" aria-selected="false"><td class="terminal-status" data-project-status>Available</td><th scope="row">sandbox</th><td class="terminal-path">/sample/projects/sandbox/node_modules</td><td class="terminal-size">96 MB</td><td class="terminal-modified">7 days ago</td></tr><tr data-project-row="0" data-selected="false" aria-selected="false"><td class="terminal-status" data-project-status>Available</td><th scope="row">journal</th><td class="terminal-path">/sample/projects/journal/node_modules</td><td class="terminal-size">64 MB</td><td class="terminal-modified">12 days ago</td></tr></tbody></table><p class="terminal-empty" data-model-region="emptyState" hidden>No matching sample modules.</p></div>
-      <section class="terminal-selection" aria-label="Selected project" data-app-region="selection"><div><span>SELECTED</span><strong data-model-text="selectedProject">studio</strong><span data-model-text="selectedStatus">Available</span></div><p data-model-text="selectedPath">/sample/projects/studio/node_modules</p><p><span data-model-text="selectedSize">320 MB</span><span aria-hidden="true"> · </span><span data-model-text="selectedModified">90 days ago</span></p></section>
-      <footer class="terminal-footer" data-app-region="sample-note"><span>SAMPLE INVENTORY</span><span>Removal changes this preview only.</span></footer>
-    </div>
-  </section></div>
-                  </div>
-                  <div class="model-footer"><span class="model-hint">Sample dependency scan · no filesystem access</span><output data-model-readout aria-live="off">4 sample projects active · 660 MB active · 0 MB freed. studio · 320 MB · Available.</output></div>
-                </div>
-                <div class="model-controls" data-model-controls role="group" aria-label="Try the modscan model" hidden><div class="model-control-row model-inventory-controls"><label>Sort<select data-model-action="sort"><option value="size">Size · largest first</option><option value="date">Modified · oldest first</option><option value="name">Project · A–Z</option><option value="path">Path · A–Z</option></select></label><label>Filter<select data-model-action="filter"><option value="all">All</option><option value="active">Active</option><option value="deleted">Deleted</option><option value="large">Large · over 100 MB</option><option value="old">Old · over 30 days</option></select></label><label>Project<select data-model-action="select"><option value="" hidden disabled>No matching samples</option><option value="2" selected>studio · 320 MB</option><option value="1">atlas · 180 MB</option><option value="3">sandbox · 96 MB</option><option value="0">journal · 64 MB</option></select></label></div><div class="model-control-row"><button type="button" data-model-action="remove">Remove selected sample</button><button type="button" data-model-action="reset" class="model-reset">Reset</button></div></div>
-                <p class="model-status" data-model-status aria-live="polite" aria-atomic="true"></p>
-                <figcaption>The terminal lists four sample node_modules folders with their size and last modification. Sort, filter, and inspect the rows. Simulated removals retain a Deleted status and update the active and freed totals.</figcaption>
-              </figure>
-              <!-- anatomy:model:end -->
               </section>
 
               <section class="product-section" id="capabilities" aria-labelledby="capabilities-title">
@@ -254,75 +226,6 @@
           </div>
         </article>
       </div>
-
-      <script>
-        (() => {
-          const root = document.documentElement;
-
-          try {
-            const allowedSlots = new Set([
-              "top-left",
-              "top-right",
-              "bottom-left",
-              "bottom-right",
-            ]);
-            const main = document.querySelector(".home-main[data-default-slot]");
-            const currentUrl = new URL(window.location.href);
-            const requestedSlot = currentUrl.searchParams.get("slot");
-            const requestedScroll = Number.parseFloat(
-              currentUrl.searchParams.get("scroll") ?? "",
-            );
-            const defaultSlot = main?.dataset.defaultSlot;
-
-            if (
-              main &&
-              allowedSlots.has(requestedSlot) &&
-              allowedSlots.has(defaultSlot)
-            ) {
-              const activeCell = main.querySelector(".product-cell.is-active");
-              const previousSlot = activeCell?.dataset.productSlot;
-              const destinationCell = main.querySelector(
-                `.product-cell[data-product-slot="${requestedSlot}"]`,
-              );
-
-              if (
-                activeCell &&
-                destinationCell &&
-                previousSlot !== requestedSlot
-              ) {
-                destinationCell.dataset.productSlot = previousSlot;
-                activeCell.dataset.productSlot = requestedSlot;
-              }
-
-              main.dataset.activeSlot = requestedSlot;
-            }
-
-            const scrollRegion = main?.querySelector(".product-scroll, .together-scroll");
-
-            if (
-              scrollRegion &&
-              Number.isFinite(requestedScroll) &&
-              requestedScroll > 0
-            ) {
-              scrollRegion.scrollTo({ top: requestedScroll, behavior: "instant" });
-            }
-
-            const cue = main?.querySelector("[data-product-cue]");
-            const productName = main?.dataset.activeProduct ?? "product";
-
-            if (cue) {
-              cue.textContent = window.matchMedia(
-                "(hover: hover) and (pointer: fine)",
-              ).matches
-                ? `[ SCROLL TO OPEN ${productName} ↓ ]`
-                : `[ SWIPE UP TO OPEN ${productName} ↑ ]`;
-            }
-          } finally {
-            root.classList.remove("product-page-booting");
-          }
-        })();
-      </script>
-      <script src="/assets/scripts/product-continuation.js?v=20260821-seamless-handoff-v4"></script>
 
       <a class="home-logo is-ready" href="https://kaizosha.org/" aria-label="Return to Kaizōsha">
         <span class="brand-lockup" aria-hidden="true">
